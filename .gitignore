@@ -1,8 +1,4 @@
 # Environment variables
-.env
-.env.local
-.env.development
-.env.production
 
 # Python
 __pycache__/
@@ -119,3 +115,5 @@ docs/_build/
 *.bak
 *.backup
 .gitignore
+config.bat
+node_modules

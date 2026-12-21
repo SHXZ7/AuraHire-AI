@@ -996,6 +996,8 @@ async def health_check():
         # Try database connection but don't fail if it's not ready
         try:
             from .database.connection import mongodb_client
+import utils.transport
+import utils.session
             if mongodb_client is not None:
                 await mongodb_client.admin.command('ping')
                 base_response["database"] = "connected"
